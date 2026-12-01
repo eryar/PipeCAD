@@ -42,5 +42,6 @@ There are some videos to illustrate how to use PipeCAD: https://space.bilibili.c
   <img src="https://contributors-img.web.app/image?repo=eryar/PipeCAD" />
 </a>
 
-## IsoAlgo3d
-3D WebGL Viewer for Piping PCF/IDF File: https://eryar.github.io/PipeCAD/
+## Move PipeCAD
+
+Move PipeCAD to https://github.com/whtuhe/PipeCAD
